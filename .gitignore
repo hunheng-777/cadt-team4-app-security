@@ -6,3 +6,10 @@ __pycache__/
 *.pyc
 
 !certs/t1_ca_cert.pem
+
+.env
+.venv/
+*.db
+__pycache__/
+.pytest_cache/
+*.sarif

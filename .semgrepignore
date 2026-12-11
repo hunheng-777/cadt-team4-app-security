@@ -1,0 +1,8 @@
+tests/
+test_*.py
+docs/
+.github/
+.venv/
+venv/
+node_modules/
+data/
