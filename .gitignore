@@ -4,3 +4,5 @@ logs/
 __pycache__/
 .venv/
 *.pyc
+
+!certs/t1_ca_cert.pem

@@ -12,6 +12,7 @@ from types import SimpleNamespace
 # --- env MUST be set before importing the app modules (they read it at import) ---
 _TMP = tempfile.mkdtemp(prefix="t4test_")
 os.environ["USE_MOCK_CRYPTO"] = "true"
+os.environ["AUTH_MODE"] = "hs256"
 os.environ["DATABASE_PATH"] = str(Path(_TMP) / "test.db")
 os.environ["AUDIT_LOG_PATH"] = str(Path(_TMP) / "audit.jsonl")
 os.environ["JWT_SECRET"] = secrets.token_urlsafe(48)
